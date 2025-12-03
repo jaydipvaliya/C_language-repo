@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+</style>
+<body>
+    <div id="image">
+        <img src="https://4kwallpapers.com/images/walls/thumbs_2t/24655.jpg" alt="">
+    </div>
+    <button id="btn">HIDE</button>
+    
+    <script>
+    var image = document.querySelector("#image");
+    var btn = document.querySelector("#btn");
+    var temp = true;
+
+     btn.addEventListener('click',()=>{
+
+      if(temp == true){
+        image.style.display = "none";
+       var state = btn.textContent = "SHOW";
+        temp = false;
+      }
+      else{
+        image.style.display = "block";
+      var state = btn.textContent = "HIDE";
+        temp = true;
+      }
+      sessionStorage.setItem('state',btn.textContent)
+
+     });
+     
+    </script>
+
+</body>
+</html>
